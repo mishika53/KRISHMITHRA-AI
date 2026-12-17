@@ -1,0 +1,41 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/dev-dist/
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Uploads & Runtime Artifacts
+backend/uploads/
+*.db
+*.sqlite3
+
+# Large ML datasets & intermediate checkpoints
+ml/datasets/raw/
+ml/datasets/processed/
+ml/models/*.pt
+ml/models/*.pth
+!ml/models/class_labels.json
+!ml/models/model_metadata.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,114 @@
+{
+  "0": {
+    "label": "wheat_yellow_rust",
+    "crop": "wheat",
+    "disease_slug": "wheat-yellow-rust",
+    "display_name": "Wheat — Yellow Rust (Stripe Rust)",
+    "is_healthy": false
+  },
+  "1": {
+    "label": "wheat_brown_rust",
+    "crop": "wheat",
+    "disease_slug": "wheat-brown-rust",
+    "display_name": "Wheat — Brown Rust (Leaf Rust)",
+    "is_healthy": false
+  },
+  "2": {
+    "label": "wheat_septoria_blotch",
+    "crop": "wheat",
+    "disease_slug": "wheat-septoria-blotch",
+    "display_name": "Wheat — Septoria Leaf Blotch",
+    "is_healthy": false
+  },
+  "3": {
+    "label": "wheat_healthy",
+    "crop": "wheat",
+    "disease_slug": "wheat-healthy",
+    "display_name": "Wheat — Healthy Leaf",
+    "is_healthy": true
+  },
+  "4": {
+    "label": "rice_blast",
+    "crop": "rice",
+    "disease_slug": "rice-leaf-blast",
+    "display_name": "Rice (Paddy) — Leaf Blast",
+    "is_healthy": false
+  },
+  "5": {
+    "label": "rice_bacterial_blight",
+    "crop": "rice",
+    "disease_slug": "rice-bacterial-leaf-blight",
+    "display_name": "Rice (Paddy) — Bacterial Leaf Blight",
+    "is_healthy": false
+  },
+  "6": {
+    "label": "rice_brown_spot",
+    "crop": "rice",
+    "disease_slug": "rice-brown-spot",
+    "display_name": "Rice (Paddy) — Brown Spot",
+    "is_healthy": false
+  },
+  "7": {
+    "label": "rice_healthy",
+    "crop": "rice",
+    "disease_slug": "rice-healthy",
+    "display_name": "Rice (Paddy) — Healthy Leaf",
+    "is_healthy": true
+  },
+  "8": {
+    "label": "cotton_leaf_curl",
+    "crop": "cotton",
+    "disease_slug": "cotton-leaf-curl",
+    "display_name": "Cotton — Cotton Leaf Curl Virus (CLCuV)",
+    "is_healthy": false
+  },
+  "9": {
+    "label": "cotton_bacterial_blight",
+    "crop": "cotton",
+    "disease_slug": "cotton-bacterial-blight",
+    "display_name": "Cotton — Bacterial Blight",
+    "is_healthy": false
+  },
+  "10": {
+    "label": "cotton_alternaria_spot",
+    "crop": "cotton",
+    "disease_slug": "cotton-alternaria-spot",
+    "display_name": "Cotton — Alternaria Leaf Spot",
+    "is_healthy": false
+  },
+  "11": {
+    "label": "cotton_healthy",
+    "crop": "cotton",
+    "disease_slug": "cotton-healthy",
+    "display_name": "Cotton — Healthy Leaf",
+    "is_healthy": true
+  },
+  "12": {
+    "label": "mustard_alternaria_blight",
+    "crop": "mustard",
+    "disease_slug": "mustard-alternaria-blight",
+    "display_name": "Mustard — Alternaria Blight",
+    "is_healthy": false
+  },
+  "13": {
+    "label": "mustard_white_rust",
+    "crop": "mustard",
+    "disease_slug": "mustard-white-rust",
+    "display_name": "Mustard — White Rust",
+    "is_healthy": false
+  },
+  "14": {
+    "label": "mustard_powdery_mildew",
+    "crop": "mustard",
+    "disease_slug": "mustard-powdery-mildew",
+    "display_name": "Mustard — Powdery Mildew",
+    "is_healthy": false
+  },
+  "15": {
+    "label": "mustard_healthy",
+    "crop": "mustard",
+    "disease_slug": "mustard-healthy",
+    "display_name": "Mustard — Healthy Leaf",
+    "is_healthy": true
+  }
+}

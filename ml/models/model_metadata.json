@@ -1,0 +1,22 @@
+{
+  "model_name": "krishimitra_mobilenet_v3_small",
+  "architecture": "mobilenet_v3_small",
+  "input_size": [
+    224,
+    224
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "num_classes": 16,
+  "opset_version": 17,
+  "weights_status": "imagenet_pretrained_backbone",
+  "max_parity_diff": 6.556510925292969e-07
+}
